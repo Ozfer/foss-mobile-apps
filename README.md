@@ -27,7 +27,7 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 | Medication reminders | ✅ **MedTimer** — offline | ✅ **Vzato** — MPL-2.0, no server, no account, iCloud sync |
 | Weight tracking | ✅ **openScale** | ⚠️ **MyWeight History** — MIT, but **$0.99** (paid, not free) |
 | Food / calorie logging | ✅ **Waistline**, **OpenNutriTracker** | ✅ **Open Food Facts – Product Scan** — free; Apache-2.0 |
-| Habit tracking | ✅ **Loop Habit Tracker** — GPL-3.0, no network permission | ✅ **Habo** — free, listing states "OPEN SOURCE". **KHabit is not on the App Store** despite being listed in the curated index |
+| Habit tracking | ✅ **Loop Habit Tracker** — GPL-3.0, no network permission | ✅ **Habo** — free, listing states "OPEN SOURCE". ✅ **Sbu Habits** (MIT). **KHabit is not on the App Store** despite being listed in the curated index |
 | Meditation | ✅ **Medito** — "No ads. No subscriptions." | ✅ **Medito** — free; AGPL-3.0 |
 | Baby tracking | ⚠️ **Baby Monito** (GPL-3.0+, F-Droid), **LibreBaby** (GPL-3.0, APK only) | ⚠️ **Little Baby Log** — GPL-3.0 *with an App Store exception* |
 
@@ -36,7 +36,7 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 | Category | Android | iOS |
 |---|---|---|
 | Expenses / budget | ✅ **Paisa** | ✅ **Outlayr** — free, listing says "open source". ⚠️ **Dime** — on store and free, but its expected repository 404s. ⚠️ **BeeCount** — the App Store "BeeCount" appears to be a different app of the same name |
-| Vehicle / fuel log | **F-Droid only** — **Vectura Garage** (MIT), Autometer (GPL-3.0), OpenOdo (GPL-3.0) | ❌ *(see Gaps)* |
+| Vehicle / fuel log | **F-Droid only** — **Vectura Garage** (MIT), Autometer (GPL-3.0), OpenOdo (GPL-3.0) | ❌ — but **Sbu Fuel** (MIT) is built and in TestFlight, not yet on the App Store |
 
 ## Utilities
 
@@ -44,14 +44,14 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 |---|---|---|
 | Calculator | ✅ **OpenCalc**, **Fossify Calculator** | ✅ **OpenCalc** — "100% free and open source, no ads, no IAP, no tracking" |
 | Scientific calculator | **Calculator++** (Apache-2.0), **ArityCalc** (Apache-2.0), **AlexCalc** (AGPL-3.0) — *F-Droid; Play not checked* | ✅ **Free42** — GPL-2.0 (RPN only) |
-| Sound / noise meter | ✅ **OpeNoise** — GPL-3.0, 100k+ installs | ✅ **OpeNoise** — same app, by Arpa Piemonte |
-| Document scanner | ✅ **OSS PDF Document Scanner**, **OpenScan** | ⚠️ **Scan Now**, **Sbu Scanner** — both on store and free, but neither listing declares a licence |
-| QR / barcode | **QR & Barcode Scanner** (Unlicense), **Barcode Scanner** (GPL-3.0), **Verdetto** (GPL-3.0) — *F-Droid; Play not checked* | ⚠️ **Sbu Scanner** — free, no licence stated. **QR Share Pro is not on the App Store** |
+| Sound / noise meter | ✅ **OpeNoise** — GPL-3.0, 100k+ installs | ✅ **OpeNoise** — same app, by Arpa Piemonte. Also ✅ **Sbu Noise** (MIT) |
+| Document scanner | ✅ **OSS PDF Document Scanner**, **OpenScan** | ⚠️ **Scan Now** — on store and free, no licence declared. *(Sbu Scanner is QR/barcode, not documents — see that row)* |
+| QR / barcode | **QR & Barcode Scanner** (Unlicense), **Barcode Scanner** (GPL-3.0), **Verdetto** (GPL-3.0) — *F-Droid; Play not checked* | ✅ **Sbu Scanner QR Barcode** — free, [MIT](https://github.com/mgiuditta/sbu-apps). **QR Share Pro is not on the App Store** |
 | Weather | ✅ **OSS Weather** — MIT | ✅ **OSS Weather** — same app |
 | Clipboard manager | **F-Droid only** — **Copypus** (MIT), package `com.emilioaugust.copypus`, F-Droid v1.7.1, confirmed not on Play | ✅ **Yank Clipboard Manager** — free, "no ads, subscriptions, analytics"; [MIT](https://github.com/koksalmehmet/yank) |
 | Magnifier | **F-Droid only** — **Magnifica** (GPL-3.0) | ❌ *(see Gaps)* |
 | Compass | **F-Droid only** — **Compass** (Apache-2.0), package `live.fourthepeople.compass`, confirmed not on Play. 📦 **Bearings** (MIT) also ships an Android APK | ✅ **Bearings Compass** — free, "no account, no ads, no tracking"; [MIT](https://github.com/bradleycowdrey/bearings) |
-| Spirit level | **F-Droid only** — inside the **Compass** app above, "laid out like the iPhone's". 📦 also inside **Bearings** (MIT) | ✅ inside **Bearings Compass** above (MIT) — "a bubble level sits in the middle of the dial" |
+| Spirit level | **F-Droid only** — inside the **Compass** app above, "laid out like the iPhone's". 📦 also inside **Bearings** (MIT) | ✅ **Sbu Level** — free, MIT, a dedicated clinometer + bubble level. Also inside **Bearings Compass** (MIT) |
 | Wi-Fi analyzer | ✅ **WiFi Analyzer (open-source)** — 10M+ installs, no internet permission | ❌ — *not possible; iOS has no public API for scanning nearby access points* |
 | SSH / terminal | ✅ **ConnectBot** — 5M+ installs | ✅ **Termix**, **Termphin** |
 | Core utilities suite | ✅ **Fossify** — gallery, calendar, contacts, files, notes, clock, camera, phone, SMS | — |
@@ -103,6 +103,14 @@ The software exists and is good — [Vectura Garage](https://github.com/fearmike
 
 ---
 
+## Projects worth watching
+
+**[sbu-apps](https://github.com/mgiuditta/sbu-apps)** (MIT) — one developer remaking paid App Store utilities as free native iOS apps: no subscription, no in-app purchases, no account, no ads, no tracking, Apple frameworks only, nothing third-party. Live and free in the **US** store: Sbu Level, Sbu Habits, Sbu Noise, Sbu Find, Sbu Scanner, Sbu Clean, Sbu Chats, Sbu Squares, Sbu Subscriptions.
+
+**Sbu Fuel** (remaking Fuelly) is in TestFlight and **Sbu Shrink** (video compression, not editing) in development, so one gap below may close. The project has no magnifier.
+
+Its README draws the line this list cares about: specs come only from public App Store data, and nothing decompiles or extracts assets from other apps.
+
 ## Porting to iOS
 
 If you want to fill an iOS gap by porting an Android app, **the licence decides whether you can.**
@@ -143,6 +151,8 @@ Of 14 iOS entries taken from that index and then checked against a live store li
 **In-app purchases: Play can be checked, the App Store cannot.** A Play listing prints an "In-app purchases" badge just under the developer name, so loading the page by package ID settles it — that is how OsmAnd's purchases were caught. Apple's search API has no IAP field at all; its `advisories` field holds *content* ratings, not purchases. iOS entries are marked IAP-free only where the app's own description says so.
 
 Checked for the Play badge and clean: Bitwarden, Organic Maps, AntennaPod, Loop Habit Tracker, Medito, Periodical, MedTimer, WiFi Analyzer, ConnectBot. Badge present: OsmAnd.
+
+**Search results differ by store region.** A US query for "Sbu" surfaced one of these apps; the same query against the Italian store returned twelve. Every one was in fact available in the US store, findable only by exact name. A regional result set is not regional availability.
 
 **Store search misses apps that don't advertise their licence.** OpenCalc was invisible to three queries including "open source calculator," and only surfaced under "calculator free no ads." F-Droid's own search returned nothing for "baby tracker" while Baby Monito's package page was live.
 

@@ -49,7 +49,7 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 | QR / barcode | **QR & Barcode Scanner** (Unlicense), **Barcode Scanner** (GPL-3.0), **Verdetto** (GPL-3.0) — *F-Droid; Play not checked* | ✅ **Sbu Scanner QR Barcode** — free, [MIT](https://github.com/mgiuditta/sbu-apps). **QR Share Pro is not on the App Store** |
 | Weather | ✅ **OSS Weather** — MIT | ✅ **OSS Weather** — same app |
 | Clipboard manager | **F-Droid only** — **Copypus** (MIT), package `com.emilioaugust.copypus`, F-Droid v1.7.1, confirmed not on Play | ✅ **Yank Clipboard Manager** — free, "no ads, subscriptions, analytics"; [MIT](https://github.com/koksalmehmet/yank) |
-| Magnifier | **F-Droid only** — **Magnifica** (GPL-3.0) | ❌ *(see Gaps)* |
+| Magnifier | **Magnifica** (GPL-3.0) — **free on F-Droid, $2.29 on Play**, package `com.jarsilio.android.magnifica` | ❌ *(see Gaps)* |
 | Compass | **F-Droid only** — **Compass** (Apache-2.0), package `live.fourthepeople.compass`, confirmed not on Play. 📦 **Bearings** (MIT) also ships an Android APK | ✅ **Bearings Compass** — free, "no account, no ads, no tracking"; [MIT](https://github.com/bradleycowdrey/bearings) |
 | Spirit level | **F-Droid only** — inside the **Compass** app above, "laid out like the iPhone's". 📦 also inside **Bearings** (MIT) | ✅ **Sbu Level** — free, MIT, a dedicated clinometer + bubble level. Also inside **Bearings Compass** (MIT) |
 | Wi-Fi analyzer | ✅ **WiFi Analyzer (open-source)** — 10M+ installs, no internet permission | ❌ — *not possible; iOS has no public API for scanning nearby access points* |
@@ -89,7 +89,7 @@ Each was checked four ways: a curated open-source iOS index, 16 App Store search
 
 For all three, **the MIT-licensed building blocks exist but nobody shipped an app**:
 
-- Magnifier — [SimpleMagnifyingView](https://github.com/Tomortec/SimpleMagnifyingView) (MIT), LNSMagnifierView (MIT) — SwiftUI view components
+- Magnifier — [SimpleMagnifyingView](https://github.com/Tomortec/SimpleMagnifyingView) (MIT), LNSMagnifierView (MIT) — confirmed to be SwiftUI **view components**, not apps: their GitHub topics are `ui`/`swiftui`/`magnifier-glass`, and the first describes itself as a view that "can be used as a magnifier as the one iOS provides". Eight App Store phrasings in total have now returned nothing open source
 - Video editing — [AnyImageKit](https://github.com/AnyImageKit/AnyImageKit) (MIT, 790★), [FMPhotoPicker](https://github.com/congnd/FMPhotoPicker) (MIT, 853★) — developer toolkits
 - Fuel logging — [Pump Log](https://github.com/rwrife/pump-log), Fuel-Info, FuelTrackingApp — Swift projects, none published to the store, most without a declared licence
 
@@ -161,6 +161,8 @@ Checked for the Play badge and clean: Bitwarden, Organic Maps, AntennaPod, Loop 
 **An app name alone is not evidence the app exists on the platform.** Two clipboard entries previously listed here as Android apps, ClipHistory and MemoryGuardian, do not exist as Android clipboard managers: the repositories under those names are a macOS clipboard manager and an NVDA screen-reader add-on, and a Linux memory tool and a macOS menu-bar monitor, respectively. Nothing anchored them to Android — no package ID, no store or F-Droid page. An entry now needs a package ID, a store link or a repository before it earns a name in a table.
 
 **A store listing's repository link can be stale.** Yank's App Store listing points at `The-PatientZero/yank`, which now redirects to `koksalmehmet/yank`. GitHub follows the rename, but the API returns 301 with no body, so a licence lookup silently reads as “no licence” unless the redirect is followed.
+
+**An app can be free on F-Droid and paid on Play.** Magnifica is GPL-3.0 and free from F-Droid, while its Play listing charges $2.29. The licence permits this — copyleft governs source availability, not price — and selling on Play while giving the F-Droid build away is a common way to fund a FOSS app. So "on Play" and "free" are separate questions, and a category can look absent from Play when it is merely priced.
 
 **Play builds and F-Droid builds of the same app are not always identical** — a Play release can include analytics that the F-Droid build strips, since F-Droid requires a reproducible build from source.
 

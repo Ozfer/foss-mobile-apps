@@ -49,7 +49,7 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 | Weather | ✅ **OSS Weather** — MIT | ✅ **OSS Weather** — same app |
 | Clipboard manager | **F-Droid only** — **Copypus** (MIT), ClipHistory, MemoryGuardian | ✅ **Yank** — MIT |
 | Magnifier | **F-Droid only** — **Magnifica** (GPL-3.0) | ❌ *(see Gaps)* |
-| Spirit level | **F-Droid only** — **Compass** (Apache-2.0) | ❌ |
+| Spirit level | **F-Droid only** — **Compass** (Apache-2.0) — a *compass* app that also contains a bubble level, "laid out like the iPhone's". Package `live.fourthepeople.compass`, confirmed not on Play | ❌ |
 | Wi-Fi analyzer | ✅ **WiFi Analyzer (open-source)** — 10M+ installs, no internet permission | ❌ — *not possible; iOS has no public API for scanning nearby access points* |
 | SSH / terminal | ✅ **ConnectBot** — 5M+ installs | ✅ **Termix**, **Termphin** |
 | Core utilities suite | ✅ **Fossify** — gallery, calendar, contacts, files, notes, clock, camera, phone, SMS | — |
@@ -128,6 +128,7 @@ Also watch for **source-available ≠ open source**. [DIYCompanion](https://gith
 - **Google Play** — listings checked by exact app name. Generic searches ("open source weather no ads") return nothing useful; only name searches work.
 - **App Store** — the iTunes Search API, scanning descriptions for licence declarations.
 - **F-Droid** — its own search index, which reports SPDX licences directly.
+- **Cross-store checks** — the most reliable method is to take an app's package ID from its F-Droid page and request that exact ID on Play. Package IDs are globally unique, so a 404 on a *known* ID is real evidence of absence; a 404 on a *guessed* ID is worthless.
 - **Licences** — read from the GitHub API where a repository was identifiable, otherwise from the F-Droid or store listing.
 - **iOS index** — [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps), the source of all 📋 entries.
 

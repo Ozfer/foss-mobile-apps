@@ -12,6 +12,7 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 | 📋 | Taken from a curated index, not individually checked |
 | ⚠️ | Unverified — treat as a lead, not a fact |
 | ❌ | Searched for and not found (**see caveat below**) |
+| — | No entry recorded yet — *not* a claim of absence |
 
 **The ❌ marks are the weakest claims here.** Store search ranks by popularity and truncates, and many open-source apps never mention their licence in the store description — so an app can be present and still invisible to a search. Several entries in this list were initially recorded as ❌ and later found. Read ❌ as "not found yet."
 
@@ -21,9 +22,9 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 
 | Category | Android | iOS |
 |---|---|---|
-| Period / cycle tracking | ✅ **Periodical** — GPL-3.0, no data collected | ❌ |
-| Medication reminders | ✅ **MedTimer** — offline | ❌ |
-| Weight tracking | ✅ **openScale** | ❌ |
+| Period / cycle tracking | ✅ **Periodical** — GPL-3.0, no data collected | ✅ **drip** (Heart of Code e.V.), **Euki** — both free, open source, data stays on device |
+| Medication reminders | ✅ **MedTimer** — offline | ✅ **Vzato** — MPL-2.0, no server, no account, iCloud sync |
+| Weight tracking | ✅ **openScale** | ⚠️ **MyWeight History** — MIT, but **$0.99** (paid, not free) |
 | Food / calorie logging | ✅ **Waistline**, **OpenNutriTracker** | 📋 **Open Food Facts** |
 | Habit tracking | ✅ **Loop Habit Tracker** — GPL-3.0, no network permission | 📋 **KHabit** (GPL-3.0), **Habo** (GPL-3.0) |
 | Meditation | ✅ **Medito** — "No ads. No subscriptions." | 📋 **Medito** |
@@ -41,10 +42,10 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 | Category | Android | iOS |
 |---|---|---|
 | Calculator | ✅ **OpenCalc**, **Fossify Calculator** | ✅ **OpenCalc** — "100% free and open source, no ads, no IAP, no tracking" |
-| Scientific / RPN | 📋 | ✅ **Free42** — GPL-2.0 |
+| Scientific / RPN | — | ✅ **Free42** — GPL-2.0 |
 | Sound / noise meter | ✅ **OpeNoise** — GPL-3.0, 100k+ installs | ✅ **OpeNoise** — same app, by Arpa Piemonte |
 | Document scanner | ✅ **OSS PDF Document Scanner**, **OpenScan** | 📋 **Scan Now**, **Sbu Scanner** |
-| QR / barcode | 📋 | 📋 **QR Share Pro**, **Sbu Scanner** |
+| QR / barcode | — | 📋 **QR Share Pro**, **Sbu Scanner** |
 | Weather | ✅ **OSS Weather** — MIT | ✅ **OSS Weather** — same app |
 | Clipboard manager | **F-Droid only** — **Copypus** (MIT), ClipHistory, MemoryGuardian | ✅ **Yank** — MIT |
 | Magnifier | **F-Droid only** — **Magnifica** (GPL-3.0) | ❌ *(see Gaps)* |
@@ -58,20 +59,20 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 | Category | Android | iOS |
 |---|---|---|
 | Podcasts | ✅ **AntennaPod** — 1M+ installs | 📋 **Pocket Casts**, **Podverse** |
-| RSS | 📋 | ✅ **NetNewsWire**, **Keryx** — *both list in-app purchases* |
-| eBooks | 📋 | ✅ **Readest** |
+| RSS | — | ✅ **NetNewsWire**, **Keryx** — *both list in-app purchases* |
+| eBooks | — | ✅ **Readest** |
 | Video editor | **F-Droid only** — **LibreCuts** (MIT, 1.3k★), Open Video Editor (GPL-3.0+), Miniter (GPL-3.0) | ❌ *(see Gaps)* |
 | Audio editor | — | — *(use [AudioMass](https://audiomass.co/), open source, runs in-browser)* |
 | Notes / outliner | ✅ **Orgzly**, **Orgzly Revived** — GPL-3.0 | ✅ **Zavala** — MIT; **Logseq** |
-| Journal | 📋 | 📋 **Pulse**, **MirrorNotes** |
-| Mind map (visual) | ❌ | ⚠️ |
+| Journal | — | 📋 **Pulse**, **MirrorNotes** |
+| Mind map (visual) | ❌ | — |
 
 ## Security & navigation
 
 | Category | Android | iOS |
 |---|---|---|
 | Password manager | 📋 **Bitwarden** | ✅ **Bitwarden**, **Proton Pass**, **Codebook** |
-| 2FA authenticator | 📋 | ✅ **2FAS**, **Authenticator** (Matt Rubin), **Duo Mobile** |
+| 2FA authenticator | — | ✅ **2FAS**, **Authenticator** (Matt Rubin), **Duo Mobile** |
 | Offline maps | 📋 **Organic Maps**, **OsmAnd** | ✅ **Organic Maps**, **OsmAnd**, **MAPS.ME** |
 
 ---
@@ -135,6 +136,8 @@ Also watch for **source-available ≠ open source**. [DIYCompanion](https://gith
 **The App Store sweep cannot detect in-app purchases.** The search API has no IAP field; its `advisories` field holds *content* ratings. Entries here are marked IAP-free only where the app's own description says so.
 
 **Store search misses apps that don't advertise their licence.** OpenCalc was invisible to three queries including "open source calculator," and only surfaced under "calculator free no ads." F-Droid's own search returned nothing for "baby tracker" while Baby Monito's package page was live.
+
+**Popularity ranking buries small apps.** An App Store API sweep for "period tracker" returned no open-source results, because drip and Euki rank below the top 25 against Flo and Clue. Both are on the store and both are open source. Any category dominated by large commercial apps should be searched by app name, not by category.
 
 **Play builds and F-Droid builds of the same app are not always identical** — a Play release can include analytics that the F-Droid build strips, since F-Droid requires a reproducible build from source.
 

@@ -49,7 +49,8 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 | Weather | ✅ **OSS Weather** — MIT | ✅ **OSS Weather** — same app |
 | Clipboard manager | **F-Droid only** — **Copypus** (MIT), ClipHistory, MemoryGuardian | ✅ **Yank** — MIT |
 | Magnifier | **F-Droid only** — **Magnifica** (GPL-3.0) | ❌ *(see Gaps)* |
-| Spirit level | **F-Droid only** — **Compass** (Apache-2.0) — a *compass* app that also contains a bubble level, "laid out like the iPhone's". Package `live.fourthepeople.compass`, confirmed not on Play | ❌ |
+| Compass | **F-Droid only** — **Compass** (Apache-2.0), package `live.fourthepeople.compass`, confirmed not on Play | ⚠️ **Bearings Compass** — free, "no account, no ads, no tracking", listing says "Open source" but **no repository or licence found** |
+| Spirit level | **F-Droid only** — inside the **Compass** app above, "laid out like the iPhone's" | ⚠️ inside **Bearings Compass** above — "a bubble level sits in the middle of the dial" |
 | Wi-Fi analyzer | ✅ **WiFi Analyzer (open-source)** — 10M+ installs, no internet permission | ❌ — *not possible; iOS has no public API for scanning nearby access points* |
 | SSH / terminal | ✅ **ConnectBot** — 5M+ installs | ✅ **Termix**, **Termphin** |
 | Core utilities suite | ✅ **Fossify** — gallery, calendar, contacts, files, notes, clock, camera, phone, SMS | — |

@@ -25,16 +25,16 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 | Period / cycle tracking | ✅ **Periodical** — GPL-3.0, no data collected | ✅ **drip** (Heart of Code e.V.), **Euki** — both free, open source, data stays on device |
 | Medication reminders | ✅ **MedTimer** — offline | ✅ **Vzato** — MPL-2.0, no server, no account, iCloud sync |
 | Weight tracking | ✅ **openScale** | ⚠️ **MyWeight History** — MIT, but **$0.99** (paid, not free) |
-| Food / calorie logging | ✅ **Waistline**, **OpenNutriTracker** | 📋 **Open Food Facts** |
-| Habit tracking | ✅ **Loop Habit Tracker** — GPL-3.0, no network permission | 📋 **KHabit** (GPL-3.0), **Habo** (GPL-3.0) |
-| Meditation | ✅ **Medito** — "No ads. No subscriptions." | 📋 **Medito** |
+| Food / calorie logging | ✅ **Waistline**, **OpenNutriTracker** | ✅ **Open Food Facts – Product Scan** — free; Apache-2.0 |
+| Habit tracking | ✅ **Loop Habit Tracker** — GPL-3.0, no network permission | ✅ **Habo** — free, listing states "OPEN SOURCE". **KHabit is not on the App Store** despite being listed in the curated index |
+| Meditation | ✅ **Medito** — "No ads. No subscriptions." | ✅ **Medito** — free; AGPL-3.0 |
 | Baby tracking | ⚠️ **Baby Monito** (GPL-3.0+, F-Droid), **LibreBaby** (GPL-3.0, APK only) | ⚠️ **Little Baby Log** — GPL-3.0 *with an App Store exception* |
 
 ## Finance
 
 | Category | Android | iOS |
 |---|---|---|
-| Expenses / budget | ✅ **Paisa** | 📋 **Dime**, **BeeCount**, **Outlayr** |
+| Expenses / budget | ✅ **Paisa** | ✅ **Outlayr** — free, listing says "open source". ⚠️ **Dime** — on store and free, but its expected repository 404s. ⚠️ **BeeCount** — the App Store "BeeCount" appears to be a different app of the same name |
 | Vehicle / fuel log | **F-Droid only** — **Vectura Garage** (MIT), Autometer (GPL-3.0), OpenOdo (GPL-3.0) | ❌ *(see Gaps)* |
 
 ## Utilities
@@ -44,13 +44,13 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 | Calculator | ✅ **OpenCalc**, **Fossify Calculator** | ✅ **OpenCalc** — "100% free and open source, no ads, no IAP, no tracking" |
 | Scientific / RPN | — | ✅ **Free42** — GPL-2.0 |
 | Sound / noise meter | ✅ **OpeNoise** — GPL-3.0, 100k+ installs | ✅ **OpeNoise** — same app, by Arpa Piemonte |
-| Document scanner | ✅ **OSS PDF Document Scanner**, **OpenScan** | 📋 **Scan Now**, **Sbu Scanner** |
-| QR / barcode | — | 📋 **QR Share Pro**, **Sbu Scanner** |
+| Document scanner | ✅ **OSS PDF Document Scanner**, **OpenScan** | ⚠️ **Scan Now**, **Sbu Scanner** — both on store and free, but neither listing declares a licence |
+| QR / barcode | — | ⚠️ **Sbu Scanner** — free, no licence stated. **QR Share Pro is not on the App Store** |
 | Weather | ✅ **OSS Weather** — MIT | ✅ **OSS Weather** — same app |
 | Clipboard manager | **F-Droid only** — **Copypus** (MIT), ClipHistory, MemoryGuardian | ✅ **Yank** — MIT |
 | Magnifier | **F-Droid only** — **Magnifica** (GPL-3.0) | ❌ *(see Gaps)* |
-| Compass | **F-Droid only** — **Compass** (Apache-2.0), package `live.fourthepeople.compass`, confirmed not on Play | ⚠️ **Bearings Compass** — free, "no account, no ads, no tracking", listing says "Open source" but **no repository or licence found** |
-| Spirit level | **F-Droid only** — inside the **Compass** app above, "laid out like the iPhone's" | ⚠️ inside **Bearings Compass** above — "a bubble level sits in the middle of the dial" |
+| Compass | **F-Droid only** — **Compass** (Apache-2.0), package `live.fourthepeople.compass`, confirmed not on Play | ✅ **Bearings Compass** — free, "no account, no ads, no tracking"; [MIT](https://github.com/bradleycowdrey/bearings) |
+| Spirit level | **F-Droid only** — inside the **Compass** app above, "laid out like the iPhone's" | ✅ inside **Bearings Compass** above (MIT) — "a bubble level sits in the middle of the dial" |
 | Wi-Fi analyzer | ✅ **WiFi Analyzer (open-source)** — 10M+ installs, no internet permission | ❌ — *not possible; iOS has no public API for scanning nearby access points* |
 | SSH / terminal | ✅ **ConnectBot** — 5M+ installs | ✅ **Termix**, **Termphin** |
 | Core utilities suite | ✅ **Fossify** — gallery, calendar, contacts, files, notes, clock, camera, phone, SMS | — |
@@ -59,22 +59,22 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 
 | Category | Android | iOS |
 |---|---|---|
-| Podcasts | ✅ **AntennaPod** — 1M+ installs | 📋 **Pocket Casts**, **Podverse** |
+| Podcasts | ✅ **AntennaPod** — 1M+ installs | ✅ **Pocket Casts** — free; MPL-2.0. ✅ **Podverse** — free; AGPL-3.0 |
 | RSS | — | ✅ **NetNewsWire**, **Keryx** — *both list in-app purchases* |
 | eBooks | — | ✅ **Readest** |
 | Video editor | **F-Droid only** — **LibreCuts** (MIT, 1.3k★), Open Video Editor (GPL-3.0+), Miniter (GPL-3.0) | ❌ *(see Gaps)* |
 | Audio editor | — | — *(use [AudioMass](https://audiomass.co/), open source, runs in-browser)* |
 | Notes / outliner | ✅ **Orgzly**, **Orgzly Revived** — GPL-3.0 | ✅ **Zavala** — MIT; **Logseq** |
-| Journal | — | 📋 **Pulse**, **MirrorNotes** |
+| Journal | — | ✅ **MirrorNotes** — free; AGPL-3.0. **Pulse** could not be found on the App Store |
 | Mind map (visual) | ❌ | — |
 
 ## Security & navigation
 
 | Category | Android | iOS |
 |---|---|---|
-| Password manager | 📋 **Bitwarden** | ✅ **Bitwarden**, **Proton Pass**, **Codebook** |
+| Password manager | 📋 **Bitwarden** — *Play listing not yet checked* | ✅ **Bitwarden**, **Proton Pass**, **Codebook** |
 | 2FA authenticator | — | ✅ **2FAS**, **Authenticator** (Matt Rubin), **Duo Mobile** |
-| Offline maps | 📋 **Organic Maps**, **OsmAnd** | ✅ **Organic Maps**, **OsmAnd**, **MAPS.ME** |
+| Offline maps | 📋 **Organic Maps**, **OsmAnd** — *Play listings not yet checked* | ✅ **Organic Maps**, **OsmAnd**, **MAPS.ME** |
 
 ---
 
@@ -131,7 +131,9 @@ Also watch for **source-available ≠ open source**. [DIYCompanion](https://gith
 - **F-Droid** — its own search index, which reports SPDX licences directly.
 - **Cross-store checks** — the most reliable method is to take an app's package ID from its F-Droid page and request that exact ID on Play. Package IDs are globally unique, so a 404 on a *known* ID is real evidence of absence; a 404 on a *guessed* ID is worthless.
 - **Licences** — read from the GitHub API where a repository was identifiable, otherwise from the F-Droid or store listing.
-- **iOS index** — [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps), the source of all 📋 entries.
+- **iOS index** — [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps), the source of 📋 entries.
+
+Of 14 iOS entries taken from that index and then checked against a live store listing, **three could not be found on the App Store at all** (KHabit, QR Share Pro, Pulse) and one appears to be a name collision with an unrelated app (BeeCount). Curated indexes go stale; treat a remaining 📋 as a lead.
 
 ### Known limitations
 

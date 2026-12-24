@@ -49,7 +49,7 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 | QR / barcode | **QR & Barcode Scanner** (Unlicense), **Barcode Scanner** (GPL-3.0), **Verdetto** (GPL-3.0) — *F-Droid; Play not checked* | ✅ **Sbu Scanner QR Barcode** — free, [MIT](https://github.com/mgiuditta/sbu-apps). **QR Share Pro is not on the App Store** |
 | Weather | ✅ **OSS Weather** — MIT | ✅ **OSS Weather** — same app |
 | Clipboard manager | **F-Droid only** — **Copypus** (MIT), package `com.emilioaugust.copypus`, F-Droid v1.7.1, confirmed not on Play | ✅ **Yank Clipboard Manager** — free, "no ads, subscriptions, analytics"; [MIT](https://github.com/koksalmehmet/yank) |
-| Magnifier | **Magnifica** (GPL-3.0) — **free on F-Droid, $2.29 on Play**, package `com.jarsilio.android.magnifica` | ❌ *(see Gaps)* |
+| Magnifier | **Magnifica** (GPL-3.0) — **free on F-Droid, $2.29 on Play**, package `com.jarsilio.android.magnifica` | 📦 **[LibreMagnifier](https://github.com/Ozfer/LibreMagnifier)** — GPL-3.0 with an App Store exception; source only, not yet submitted |
 | Compass | **F-Droid only** — **Compass** (Apache-2.0), package `live.fourthepeople.compass`, confirmed not on Play. 📦 **Bearings** (MIT) also ships an Android APK | ✅ **Bearings Compass** — free, "no account, no ads, no tracking"; [MIT](https://github.com/bradleycowdrey/bearings) |
 | Spirit level | **F-Droid only** — inside the **Compass** app above, "laid out like the iPhone's". 📦 also inside **Bearings** (MIT) | ✅ **Sbu Level** — free, MIT, a dedicated clinometer + bubble level. Also inside **Bearings Compass** (MIT) |
 | Wi-Fi analyzer | ✅ **WiFi Analyzer (open-source)** — 10M+ installs, no internet permission | ❌ — *not possible; iOS has no public API for scanning nearby access points* |
@@ -83,7 +83,16 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 
 ### Not found on the App Store as open source
 
-**Vehicle / fuel log**, **magnifier**, **video editor**.
+**Vehicle / fuel log**, **video editor**, and until now **magnifier**.
+
+The magnifier gap is now filled at the source level by
+[LibreMagnifier](https://github.com/Ozfer/LibreMagnifier), written because
+eight App Store phrasings turned up nothing: free, GPL-3.0 with a section 7
+App Store exception, no ads, no in-app purchases, no tracking, and no
+networking code at all. It carries the features the paid magnifiers charge
+for — Read Aloud, ten colour filters, stabilisation, manual focus, a reading
+guide, colour identification, 4K/60fps. It is marked 📦 rather than ✅
+because it is not on the App Store yet, which is the honest mark for it.
 
 Each was checked four ways: a curated open-source iOS index, 16 App Store search-API queries across synonyms, web searches, and a GitHub repository search cross-checked against the store. Nothing surfaced.
 

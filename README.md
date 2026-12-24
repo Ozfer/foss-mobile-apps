@@ -11,6 +11,7 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 | ✅ | Store listing checked directly — app confirmed present |
 | 📋 | Taken from a curated index, not individually checked |
 | ⚠️ | Unverified — treat as a lead, not a fact |
+| 📦 | Published only as a release download (GitHub APK, .dmg) — in no store |
 | ❌ | Searched for and not found (**see caveat below**) |
 | — | No entry recorded yet — *not* a claim of absence |
 
@@ -47,10 +48,10 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 | Document scanner | ✅ **OSS PDF Document Scanner**, **OpenScan** | ⚠️ **Scan Now**, **Sbu Scanner** — both on store and free, but neither listing declares a licence |
 | QR / barcode | **QR & Barcode Scanner** (Unlicense), **Barcode Scanner** (GPL-3.0), **Verdetto** (GPL-3.0) — *F-Droid; Play not checked* | ⚠️ **Sbu Scanner** — free, no licence stated. **QR Share Pro is not on the App Store** |
 | Weather | ✅ **OSS Weather** — MIT | ✅ **OSS Weather** — same app |
-| Clipboard manager | **F-Droid only** — **Copypus** (MIT), ClipHistory, MemoryGuardian | ✅ **Yank** — MIT |
+| Clipboard manager | **F-Droid only** — **Copypus** (MIT), package `com.emilioaugust.copypus`, F-Droid v1.7.1, confirmed not on Play | ✅ **Yank Clipboard Manager** — free, "no ads, subscriptions, analytics"; [MIT](https://github.com/koksalmehmet/yank) |
 | Magnifier | **F-Droid only** — **Magnifica** (GPL-3.0) | ❌ *(see Gaps)* |
-| Compass | **F-Droid only** — **Compass** (Apache-2.0), package `live.fourthepeople.compass`, confirmed not on Play | ✅ **Bearings Compass** — free, "no account, no ads, no tracking"; [MIT](https://github.com/bradleycowdrey/bearings) |
-| Spirit level | **F-Droid only** — inside the **Compass** app above, "laid out like the iPhone's" | ✅ inside **Bearings Compass** above (MIT) — "a bubble level sits in the middle of the dial" |
+| Compass | **F-Droid only** — **Compass** (Apache-2.0), package `live.fourthepeople.compass`, confirmed not on Play. 📦 **Bearings** (MIT) also ships an Android APK | ✅ **Bearings Compass** — free, "no account, no ads, no tracking"; [MIT](https://github.com/bradleycowdrey/bearings) |
+| Spirit level | **F-Droid only** — inside the **Compass** app above, "laid out like the iPhone's". 📦 also inside **Bearings** (MIT) | ✅ inside **Bearings Compass** above (MIT) — "a bubble level sits in the middle of the dial" |
 | Wi-Fi analyzer | ✅ **WiFi Analyzer (open-source)** — 10M+ installs, no internet permission | ❌ — *not possible; iOS has no public API for scanning nearby access points* |
 | SSH / terminal | ✅ **ConnectBot** — 5M+ installs | ✅ **Termix**, **Termphin** |
 | Core utilities suite | ✅ **Fossify** — gallery, calendar, contacts, files, notes, clock, camera, phone, SMS | — |
@@ -127,11 +128,13 @@ Also watch for **source-available ≠ open source**. [DIYCompanion](https://gith
 ## Method
 
 - **Google Play** — listings checked by exact app name. Generic searches ("open source weather no ads") return nothing useful; only name searches work.
-- **App Store** — the iTunes Search API, scanning descriptions for licence declarations.
+- **App Store** — the iTunes Search API, scanning descriptions for licence declarations, then following the listing's `sellerUrl` to the developer's own page. That second hop matters: Bearings Compass and Yank both say only "open source" in the description, with no repository link, and both were resolved through `sellerUrl`.
 - **F-Droid** — its own search index, which reports SPDX licences directly.
 - **Cross-store checks** — the most reliable method is to take an app's package ID from its F-Droid page and request that exact ID on Play. Package IDs are globally unique, so a 404 on a *known* ID is real evidence of absence; a 404 on a *guessed* ID is worthless.
 - **Licences** — read from the GitHub API where a repository was identifiable, otherwise from the F-Droid or store listing.
 - **iOS index** — [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps), the source of 📋 entries.
+
+Checked the other way round, against the index generated December 23, 2026 (1,839 projects): **17 of this list’s 40 iOS entries are absent from it** — drip, Euki, Vzato, MyWeight History, Little Baby Log, OpenCalc, Free42, OpeNoise, Yank, Bearings, Termix, Keryx, Proton Pass, Codebook, Duo Mobile and MAPS.ME, plus AntennaPod, which is Android-only and correctly absent. The split is clean: every entry verified here against a live store listing is missing from the index, and every 📋 entry is in it. The two lists are close to complementary, so neither is a substitute for the other.
 
 Of 14 iOS entries taken from that index and then checked against a live store listing, **three could not be found on the App Store at all** (KHabit, QR Share Pro, Pulse) and one appears to be a name collision with an unrelated app (BeeCount). Curated indexes go stale; treat a remaining 📋 as a lead.
 
@@ -144,6 +147,10 @@ Checked for the Play badge and clean: Bitwarden, Organic Maps, AntennaPod, Loop 
 **Store search misses apps that don't advertise their licence.** OpenCalc was invisible to three queries including "open source calculator," and only surfaced under "calculator free no ads." F-Droid's own search returned nothing for "baby tracker" while Baby Monito's package page was live.
 
 **Popularity ranking buries small apps.** An App Store API sweep for "period tracker" returned no open-source results, because drip and Euki rank below the top 25 against Flo and Clue. Both are on the store and both are open source. Any category dominated by large commercial apps should be searched by app name, not by category.
+
+**An app name alone is not evidence the app exists on the platform.** Two clipboard entries previously listed here as Android apps, ClipHistory and MemoryGuardian, do not exist as Android clipboard managers: the repositories under those names are a macOS clipboard manager and an NVDA screen-reader add-on, and a Linux memory tool and a macOS menu-bar monitor, respectively. Nothing anchored them to Android — no package ID, no store or F-Droid page. An entry now needs a package ID, a store link or a repository before it earns a name in a table.
+
+**A store listing's repository link can be stale.** Yank's App Store listing points at `The-PatientZero/yank`, which now redirects to `koksalmehmet/yank`. GitHub follows the rename, but the API returns 301 with no body, so a licence lookup silently reads as “no licence” unless the redirect is followed.
 
 **Play builds and F-Droid builds of the same app are not always identical** — a Play release can include analytics that the F-Droid build strips, since F-Droid requires a reproducible build from source.
 

@@ -42,10 +42,10 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 | Category | Android | iOS |
 |---|---|---|
 | Calculator | ✅ **OpenCalc**, **Fossify Calculator** | ✅ **OpenCalc** — "100% free and open source, no ads, no IAP, no tracking" |
-| Scientific / RPN | — | ✅ **Free42** — GPL-2.0 |
+| Scientific calculator | **Calculator++** (Apache-2.0), **ArityCalc** (Apache-2.0), **AlexCalc** (AGPL-3.0) — *F-Droid; Play not checked* | ✅ **Free42** — GPL-2.0 (RPN only) |
 | Sound / noise meter | ✅ **OpeNoise** — GPL-3.0, 100k+ installs | ✅ **OpeNoise** — same app, by Arpa Piemonte |
 | Document scanner | ✅ **OSS PDF Document Scanner**, **OpenScan** | ⚠️ **Scan Now**, **Sbu Scanner** — both on store and free, but neither listing declares a licence |
-| QR / barcode | — | ⚠️ **Sbu Scanner** — free, no licence stated. **QR Share Pro is not on the App Store** |
+| QR / barcode | **QR & Barcode Scanner** (Unlicense), **Barcode Scanner** (GPL-3.0), **Verdetto** (GPL-3.0) — *F-Droid; Play not checked* | ⚠️ **Sbu Scanner** — free, no licence stated. **QR Share Pro is not on the App Store** |
 | Weather | ✅ **OSS Weather** — MIT | ✅ **OSS Weather** — same app |
 | Clipboard manager | **F-Droid only** — **Copypus** (MIT), ClipHistory, MemoryGuardian | ✅ **Yank** — MIT |
 | Magnifier | **F-Droid only** — **Magnifica** (GPL-3.0) | ❌ *(see Gaps)* |
@@ -60,21 +60,21 @@ Most existing lists cover one platform, or include F-Droid-only apps without say
 | Category | Android | iOS |
 |---|---|---|
 | Podcasts | ✅ **AntennaPod** — 1M+ installs | ✅ **Pocket Casts** — free; MPL-2.0. ✅ **Podverse** — free; AGPL-3.0 |
-| RSS | — | ✅ **NetNewsWire**, **Keryx** — *both list in-app purchases* |
-| eBooks | — | ✅ **Readest** |
-| Video editor | **F-Droid only** — **LibreCuts** (MIT, 1.3k★), Open Video Editor (GPL-3.0+), Miniter (GPL-3.0) | ❌ *(see Gaps)* |
-| Audio editor | — | — *(use [AudioMass](https://audiomass.co/), open source, runs in-browser)* |
+| RSS | ✅ **Feeder** (GPL-3.0, NoNonsenseApps), ✅ **FeedFlow** (Apache-2.0) — both on Play | ✅ **NetNewsWire**, **Keryx** — *both list in-app purchases* |
+| eBooks | ⚠️ **BookOrbit** (AGPL-3.0) — self-hosted library client, not a standalone reader | ✅ **Readest** |
+| Video editor | **F-Droid only** — **LibreCuts** (MIT, 1.3k★), Open Video Editor (GPL-3.0+), Miniter (GPL-3.0), Videomator (AGPL-3.0, multi-track) | ❌ *(see Gaps)* |
+| Audio editor | **Videomator** (AGPL-3.0) — multi-track video *and* audio editor; *F-Droid; Play not checked* | — *(use [AudioMass](https://audiomass.co/), open source, runs in-browser)* |
 | Notes / outliner | ✅ **Orgzly**, **Orgzly Revived** — GPL-3.0 | ✅ **Zavala** — MIT; **Logseq** |
-| Journal | — | ✅ **MirrorNotes** — free; AGPL-3.0. **Pulse** could not be found on the App Store |
+| Journal | ❌ — no F-Droid result for "journal" or "diary" | ✅ **MirrorNotes** — free; AGPL-3.0. **Pulse** could not be found on the App Store |
 | Mind map (visual) | ❌ | — |
 
 ## Security & navigation
 
 | Category | Android | iOS |
 |---|---|---|
-| Password manager | 📋 **Bitwarden** — *Play listing not yet checked* | ✅ **Bitwarden**, **Proton Pass**, **Codebook** |
-| 2FA authenticator | — | ✅ **2FAS**, **Authenticator** (Matt Rubin), **Duo Mobile** |
-| Offline maps | 📋 **Organic Maps**, **OsmAnd** — *Play listings not yet checked* | ✅ **Organic Maps**, **OsmAnd**, **MAPS.ME** |
+| Password manager | ✅ **Bitwarden** — 10M+ installs, listing says "trusted open source password manager", no IAP badge | ✅ **Bitwarden**, **Proton Pass**, **Codebook** |
+| 2FA authenticator | ✅ **Aegis Authenticator** — on Play, 1M+ installs, 4.6★. Also **Clockwork** (MIT) on F-Droid, no network permission | ✅ **2FAS**, **Authenticator** (Matt Rubin), **Duo Mobile** |
+| Offline maps | ✅ **Organic Maps** — 5M+ installs, no IAP badge. ⚠️ **OsmAnd** — 10M+ installs but **its Play listing shows an In-app purchases badge** | ✅ **Organic Maps**, **OsmAnd**, **MAPS.ME** |
 
 ---
 
@@ -137,7 +137,9 @@ Of 14 iOS entries taken from that index and then checked against a live store li
 
 ### Known limitations
 
-**The App Store sweep cannot detect in-app purchases.** The search API has no IAP field; its `advisories` field holds *content* ratings. Entries here are marked IAP-free only where the app's own description says so.
+**In-app purchases: Play can be checked, the App Store cannot.** A Play listing prints an "In-app purchases" badge just under the developer name, so loading the page by package ID settles it — that is how OsmAnd's purchases were caught. Apple's search API has no IAP field at all; its `advisories` field holds *content* ratings, not purchases. iOS entries are marked IAP-free only where the app's own description says so.
+
+Checked for the Play badge and clean: Bitwarden, Organic Maps, AntennaPod, Loop Habit Tracker, Medito, Periodical, MedTimer, WiFi Analyzer, ConnectBot. Badge present: OsmAnd.
 
 **Store search misses apps that don't advertise their licence.** OpenCalc was invisible to three queries including "open source calculator," and only surfaced under "calculator free no ads." F-Droid's own search returned nothing for "baby tracker" while Baby Monito's package page was live.
 

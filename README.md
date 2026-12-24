@@ -1,0 +1,156 @@
+# Open-Source Mobile Apps — Android & iOS
+
+Open-source apps for everyday phone utilities, with **no ads and no in-app purchases**, available from the **official stores** (Google Play / Apple App Store) wherever possible.
+
+Most existing lists cover one platform, or include F-Droid-only apps without saying so, or stop at "open source" without checking whether an app is actually free of ads and purchases. This one tracks all of that per app, and marks how each entry was checked.
+
+## Verification key
+
+| Mark | Meaning |
+|------|---------|
+| ✅ | Store listing checked directly — app confirmed present |
+| 📋 | Taken from a curated index, not individually checked |
+| ⚠️ | Unverified — treat as a lead, not a fact |
+| ❌ | Searched for and not found (**see caveat below**) |
+
+**The ❌ marks are the weakest claims here.** Store search ranks by popularity and truncates, and many open-source apps never mention their licence in the store description — so an app can be present and still invisible to a search. Several entries in this list were initially recorded as ❌ and later found. Read ❌ as "not found yet."
+
+---
+
+## Health & body
+
+| Category | Android | iOS |
+|---|---|---|
+| Period / cycle tracking | ✅ **Periodical** — GPL-3.0, no data collected | ❌ |
+| Medication reminders | ✅ **MedTimer** — offline | ❌ |
+| Weight tracking | ✅ **openScale** | ❌ |
+| Food / calorie logging | ✅ **Waistline**, **OpenNutriTracker** | 📋 **Open Food Facts** |
+| Habit tracking | ✅ **Loop Habit Tracker** — GPL-3.0, no network permission | 📋 **KHabit** (GPL-3.0), **Habo** (GPL-3.0) |
+| Meditation | ✅ **Medito** — "No ads. No subscriptions." | 📋 **Medito** |
+| Baby tracking | ⚠️ **Baby Monito** (GPL-3.0+, F-Droid), **LibreBaby** (GPL-3.0, APK only) | ⚠️ **Little Baby Log** — GPL-3.0 *with an App Store exception* |
+
+## Finance
+
+| Category | Android | iOS |
+|---|---|---|
+| Expenses / budget | ✅ **Paisa** | 📋 **Dime**, **BeeCount**, **Outlayr** |
+| Vehicle / fuel log | **F-Droid only** — **Vectura Garage** (MIT), Autometer (GPL-3.0), OpenOdo (GPL-3.0) | ❌ *(see Gaps)* |
+
+## Utilities
+
+| Category | Android | iOS |
+|---|---|---|
+| Calculator | ✅ **OpenCalc**, **Fossify Calculator** | ✅ **OpenCalc** — "100% free and open source, no ads, no IAP, no tracking" |
+| Scientific / RPN | 📋 | ✅ **Free42** — GPL-2.0 |
+| Sound / noise meter | ✅ **OpeNoise** — GPL-3.0, 100k+ installs | ✅ **OpeNoise** — same app, by Arpa Piemonte |
+| Document scanner | ✅ **OSS PDF Document Scanner**, **OpenScan** | 📋 **Scan Now**, **Sbu Scanner** |
+| QR / barcode | 📋 | 📋 **QR Share Pro**, **Sbu Scanner** |
+| Weather | ✅ **OSS Weather** — MIT | ✅ **OSS Weather** — same app |
+| Clipboard manager | **F-Droid only** — **Copypus** (MIT), ClipHistory, MemoryGuardian | ✅ **Yank** — MIT |
+| Magnifier | **F-Droid only** — **Magnifica** (GPL-3.0) | ❌ *(see Gaps)* |
+| Spirit level | **F-Droid only** — **Compass** (Apache-2.0) | ❌ |
+| Wi-Fi analyzer | ✅ **WiFi Analyzer (open-source)** — 10M+ installs, no internet permission | ❌ — *not possible; iOS has no public API for scanning nearby access points* |
+| SSH / terminal | ✅ **ConnectBot** — 5M+ installs | ✅ **Termix**, **Termphin** |
+| Core utilities suite | ✅ **Fossify** — gallery, calendar, contacts, files, notes, clock, camera, phone, SMS | — |
+
+## Media & documents
+
+| Category | Android | iOS |
+|---|---|---|
+| Podcasts | ✅ **AntennaPod** — 1M+ installs | 📋 **Pocket Casts**, **Podverse** |
+| RSS | 📋 | ✅ **NetNewsWire**, **Keryx** — *both list in-app purchases* |
+| eBooks | 📋 | ✅ **Readest** |
+| Video editor | **F-Droid only** — **LibreCuts** (MIT, 1.3k★), Open Video Editor (GPL-3.0+), Miniter (GPL-3.0) | ❌ *(see Gaps)* |
+| Audio editor | — | — *(use [AudioMass](https://audiomass.co/), open source, runs in-browser)* |
+| Notes / outliner | ✅ **Orgzly**, **Orgzly Revived** — GPL-3.0 | ✅ **Zavala** — MIT; **Logseq** |
+| Journal | 📋 | 📋 **Pulse**, **MirrorNotes** |
+| Mind map (visual) | ❌ | ⚠️ |
+
+## Security & navigation
+
+| Category | Android | iOS |
+|---|---|---|
+| Password manager | 📋 **Bitwarden** | ✅ **Bitwarden**, **Proton Pass**, **Codebook** |
+| 2FA authenticator | 📋 | ✅ **2FAS**, **Authenticator** (Matt Rubin), **Duo Mobile** |
+| Offline maps | 📋 **Organic Maps**, **OsmAnd** | ✅ **Organic Maps**, **OsmAnd**, **MAPS.ME** |
+
+---
+
+## Gaps
+
+### Not found on the App Store as open source
+
+**Vehicle / fuel log**, **magnifier**, **video editor**.
+
+Each was checked four ways: a curated open-source iOS index, 16 App Store search-API queries across synonyms, web searches, and a GitHub repository search cross-checked against the store. Nothing surfaced.
+
+For all three, **the MIT-licensed building blocks exist but nobody shipped an app**:
+
+- Magnifier — [SimpleMagnifyingView](https://github.com/Tomortec/SimpleMagnifyingView) (MIT), LNSMagnifierView (MIT) — SwiftUI view components
+- Video editing — [AnyImageKit](https://github.com/AnyImageKit/AnyImageKit) (MIT, 790★), [FMPhotoPicker](https://github.com/congnd/FMPhotoPicker) (MIT, 853★) — developer toolkits
+- Fuel logging — [Pump Log](https://github.com/rwrife/pump-log), Fuel-Info, FuelTrackingApp — Swift projects, none published to the store, most without a declared licence
+
+Two of the three probably stay empty because iOS ships a built-in Magnifier and Photos/iMovie cover basic video editing. **Fuel logging has no built-in** — but over 30 closed-source apps serve it, including CARFAX Car Care (130k ratings) and Driversnote (40k), so the need is met commercially.
+
+### Available on F-Droid but not Google Play
+
+Clipboard manager, magnifier, spirit level, vehicle/fuel log, video editor.
+
+The software exists and is good — [Vectura Garage](https://github.com/fearmikey/Vectura-Garage) is MIT-licensed, offline, ad-free — but these developers never published to Play. Google's $25 is trivial next to Apple's $99/year; the friction is the Play Console itself: identity verification, a privacy policy, and target-API deadlines that force a yearly rebuild or delisting.
+
+---
+
+## Porting to iOS
+
+If you want to fill an iOS gap by porting an Android app, **the licence decides whether you can.**
+
+- **MIT / Apache-2.0 / BSD** — port it, ship it, license your version however you like. Keep the copyright notice.
+- **GPL-3.0** — the copyright *holder* can publish to the App Store (Signal and Free42 both do), but a third party generally cannot: Apple's terms add redistribution restrictions the GPL forbids. VLC and GNU Go were both pulled after complaints.
+
+For a GPL project, the clean route is to ask the author for an **additional permission under GPLv3 §7** — an App Store exception. The app stays GPL and the source stays public; only the distribution restriction is waived. [Little Baby Log](https://github.com/harrisliangsu/little-baby-log) ships with exactly this.
+
+**Permissively licensed Android apps that fill an iOS gap:**
+
+| App | Licence | Fills |
+|---|---|---|
+| [Vectura Garage](https://github.com/fearmikey/Vectura-Garage) | MIT | Vehicle / fuel log |
+| [LibreCuts](https://github.com/tharunbirla/LibreCuts) | MIT | Video editor |
+
+A licence grants rights to the **code, not the name**. App names are trademarks and no open-source licence conveys them — this is why Debian shipped Firefox as Iceweasel. Pick your own name and credit the original in the description.
+
+Also watch for **source-available ≠ open source**. [DIYCompanion](https://github.com/cttech-io/DIYCompanion) is on the App Store with public source, but its terms permit personal and educational use only and require written permission for store distribution.
+
+---
+
+## Method
+
+- **Google Play** — listings checked by exact app name. Generic searches ("open source weather no ads") return nothing useful; only name searches work.
+- **App Store** — the iTunes Search API, scanning descriptions for licence declarations.
+- **F-Droid** — its own search index, which reports SPDX licences directly.
+- **Licences** — read from the GitHub API where a repository was identifiable, otherwise from the F-Droid or store listing.
+- **iOS index** — [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps), the source of all 📋 entries.
+
+### Known limitations
+
+**The App Store sweep cannot detect in-app purchases.** The search API has no IAP field; its `advisories` field holds *content* ratings. Entries here are marked IAP-free only where the app's own description says so.
+
+**Store search misses apps that don't advertise their licence.** OpenCalc was invisible to three queries including "open source calculator," and only surfaced under "calculator free no ads." F-Droid's own search returned nothing for "baby tracker" while Baby Monito's package page was live.
+
+**Play builds and F-Droid builds of the same app are not always identical** — a Play release can include analytics that the F-Droid build strips, since F-Droid requires a reproducible build from source.
+
+Data current as of December 2026.
+
+## Contributing
+
+Corrections welcome, especially:
+
+- Apps wrongly marked ❌ — a store link settles it
+- 📋 entries verified against a live store listing
+- Licence corrections, particularly source-available projects described as open source
+- Confirmation of whether an app has in-app purchases
+
+Please include a store link or repository URL.
+
+## Licence
+
+[CC0 1.0](LICENSE) — public domain. Copy it, fork it, republish it.
